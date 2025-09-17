@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Plant Control - Smart Farming Interface</title>
+    <link rel="stylesheet" href="sample.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="material-symbols-outlined logo-icon">eco</span>
+                <h1 class="logo-text">AgriVance</h1>
+            </div>
+            <nav class="nav">
+                <a href="sample.html" class="nav-link">Dashboard</a>
+            </nav>
+            <div class="user-avatar" style="background-image: url('logosample.jpg'); background-size: cover; background-position: center;"></div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="control-panel">
+            <div class="panel-header">
+                <h2 class="panel-title">Control Growth</h2>
+                <p class="panel-subtitle">Select a plant.</p>
+            </div>
+            
+            <form class="control-form" id="plantForm">
+                <div class="form-group">
+                    <select class="form-select" id="plantSelect" name="plant" required>
+                        <option value="" disabled selected>Choose a plant species</option>
+                        <option value="tomato">🍅 Tomato - Solanum Lycopersicum</option>
+                        <option value="lettuce">🥬 Lettuce - Lactuca Sativa</option>
+                        <option value="cucumber">🥒 Cucumber - Cucumis Sativus</option>
+                        <option value="basil">🌿 Basil - Ocimum Basilicum</option>
+                        <option value="pepper">🌶️ Pepper - Capsicum Annuum</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="submit-button" id="submitBtn">
+                    <span class="material-symbols-outlined button-icon">send</span>
+                    Send to Arduino
+                </button>
+            </form>
+            
+            <div class="status-container">
+                <div class="status-message" id="statusMessage">
+                    <span class="status-label">System Status:</span>
+                    <span id="statusText">Standby - Ready for commands</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="sample.js"></script>
+</body>
+</html>
